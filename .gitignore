@@ -1,0 +1,18 @@
+# Virtualenvs
+.venv/
+venv/
+
+# Python cache and build
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
